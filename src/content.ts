@@ -1,14 +1,14 @@
 function removeStickers() {
-  document.querySelectorAll("yt-overlay-sticker").forEach((el) => el.remove());
+	document.querySelectorAll('yt-overlay-sticker').forEach(el => el.remove())
 }
 
-removeStickers();
+removeStickers()
 
 const observer = new MutationObserver(() => {
-  removeStickers();
-});
+	removeStickers()
+})
 
 observer.observe(document.body, {
-  childList: true,
-  subtree: true,
-});
+	childList: true,
+	subtree: true,
+})

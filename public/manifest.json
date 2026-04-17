@@ -1,13 +1,16 @@
 {
-  "manifest_version": 3,
-  "name": "YouTube Shorts Sticker Remover",
-  "version": "1.0",
-  "description": "Remove yt-overlay-sticker from YouTube Shorts",
-  "content_scripts": [
-    {
-      "matches": ["https://www.youtube.com/shorts/*"],
-      "js": ["content.js"],
-      "run_at": "document_idle"
-    }
-  ]
+	"manifest_version": 3,
+	"name": "YouTube Shorts Sticker Remover",
+	"version": "1.0",
+	"description": "Remove yt-overlay-sticker from YouTube Shorts",
+	"action": {
+		"default_popup": "index.html"
+	},
+	"content_scripts": [
+		{
+			"matches": ["https://www.youtube.com/shorts/*"],
+			"js": ["content.js"],
+			"run_at": "document_idle"
+		}
+	]
 }
