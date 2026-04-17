@@ -1,6 +1,6 @@
 {
 	"manifest_version": 3,
-	"name": "YouTube Shorts Sticker Remover",
+	"name": "Shorts Add Blocker",
 	"version": "1.0",
 	"description": "Remove yt-overlay-sticker from YouTube Shorts",
 	"action": {
