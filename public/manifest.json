@@ -8,9 +8,9 @@
 	},
 	"content_scripts": [
 		{
-			"matches": ["https://www.youtube.com/shorts/*"],
+			"matches": ["*://www.youtube.com/shorts/*"],
 			"js": ["content.js"],
-			"run_at": "document_idle"
+			"run_at": "document_start"
 		}
 	]
 }
